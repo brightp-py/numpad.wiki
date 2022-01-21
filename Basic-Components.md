@@ -1,5 +1,3 @@
-# Basic Components
-
 Numpad consists of a few main components:
 
 * Numbers
