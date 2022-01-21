@@ -1,5 +1,3 @@
-# Numpad
-
 Numpad is a language that can be written using only the keyboard's numpad.
 
 It consists solely of the digits, 0 through 9, the operators '+', '-', '*', and '/', and the decimal '.'. Together with the newline '\n', this means numpad works with just 16 characters.
@@ -15,3 +13,5 @@ This following program will return our upside-down greeting:
 ```
 
 ## Table of Contents
+
+* [Basic Components](https://github.com/brightp-py/numpad/wiki/Basic-Components)
