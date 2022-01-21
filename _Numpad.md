@@ -15,3 +15,4 @@ This following program will return our upside-down greeting:
 ## Table of Contents
 
 * [Basic Components](https://github.com/brightp-py/numpad/wiki/Basic-Components)
+  * [Numbers](https://github.com/brightp-py/numpad/wiki/Basic-Components#numbers)
